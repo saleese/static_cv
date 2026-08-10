@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>MyHub CV</title>
+<link rel="icon" type="image/png" href="resource/icon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@400;500;600;700;900&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header class="site-header">
+  <div class="header-inner">
+    <button id="hamburgerBtn" class="icon-btn hamburger-btn" aria-label="Menu" aria-expanded="false">
+      <svg viewBox="0 0 24 24" class="icon-line"><path d="M3 6h18M3 12h18M3 18h18"/></svg>
+      <svg viewBox="0 0 24 24" class="icon-close"><path d="M6 6l12 12M18 6L6 18"/></svg>
+    </button>
+
+    <h1 class="brand" id="brandName">&nbsp;</h1>
+
+    <nav class="main-nav" id="mainNav" aria-label="Section navigation">
+      <ul></ul>
+    </nav>
+
+    <div class="header-controls">
+      <button id="langToggle" class="icon-btn lang-btn" aria-label="Toggle language" type="button">EN</button>
+      <button id="themeToggle" class="icon-btn" aria-label="Toggle dark mode" type="button">
+        <svg viewBox="0 0 24 24" class="icon-sun"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M4.93 19.07l1.41-1.41M17.66 6.34l1.41-1.41"/></svg>
+        <svg viewBox="0 0 24 24" class="icon-moon"><path d="M20 14.5A8.5 8.5 0 1 1 9.5 4a6.5 6.5 0 0 0 10.5 10.5z"/></svg>
+      </button>
+      <button id="printBtn" class="icon-btn" aria-label="Print" type="button">
+        <svg viewBox="0 0 24 24" class="icon-line"><path d="M6 9V3h12v6M6 18H4a1 1 0 0 1-1-1v-6a1 1 0 0 1 1-1h16a1 1 0 0 1 1 1v6a1 1 0 0 1-1 1h-2M6 14h12v7H6v-7z"/></svg>
+      </button>
+    </div>
+  </div>
+</header>
+
+<main class="layout">
+  <aside class="profile-panel" id="profilePanel"></aside>
+  <section class="content-panel" id="contentPanel"></section>
+</main>
+
+<script src="script.js"></script>
+</body>
+</html>

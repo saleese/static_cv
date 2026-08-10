@@ -1,0 +1,196 @@
+{
+  "profile": {
+    "photo": "resource/icon.png",
+    "name": { "ko": "이선아", "en": "Sunah Lee" },
+    "degree": { "ko": "박사", "en": "Ph.D." },
+    "badges": [
+      { "ko": "교수", "en": "Professor" },
+      { "ko": "소프트웨어 진화·구조 연구자", "en": "Software Evolution & Architecture Researcher" }
+    ],
+    "birthDate": "1985-04-12",
+    "address": { "ko": "경상남도 진주시", "en": "Jinju, Gyeongsangnam-do, Korea" },
+    "militaryService": { "ko": "해당없음", "en": "N/A" },
+    "email": "saleese@gmail.com",
+    "mobile": "010-1234-5678",
+    "affiliation": { "ko": "경상국립대학교 컴퓨터과학부", "en": "Dept. of Computer Science, Gyeongsang National University" },
+    "social": [
+      { "type": "github", "label": "GitHub", "url": "https://github.com/sunahlee" },
+      { "type": "scholar", "label": "Google Scholar", "url": "https://scholar.google.com/citations?user=sunahlee" },
+      { "type": "linkedin", "label": "LinkedIn", "url": "https://www.linkedin.com/in/sunahlee" }
+    ]
+  },
+
+  "intro": {
+    "ko": "소프트웨어 진화와 아키텍처를 연구하는 소프트웨어 공학자입니다. 대규모 시스템이 시간이 지나면서 어떻게 변화하고 노후화되는지를 정량적으로 분석하고, 이를 바탕으로 유지보수와 리팩토링을 돕는 도구를 만드는 데 관심이 있습니다. 현재 경상국립대학교에서 학생들과 함께 소프트웨어 구조 분석과 코드 품질 연구를 진행하고 있습니다.",
+    "en": "I am a software engineer and researcher focused on software evolution and architecture. My work centers on quantitatively analyzing how large-scale systems change and decay over time, and on building tools that support maintenance and refactoring based on those insights. I currently lead software architecture and code quality research at Gyeongsang National University."
+  },
+
+  "education": [
+    {
+      "degree": { "ko": "박사", "en": "Ph.D." },
+      "school": { "ko": "한국과학기술원 (KAIST)", "en": "Korea Advanced Institute of Science and Technology (KAIST)" },
+      "major": { "ko": "전산학부 (소프트웨어공학 전공)", "en": "School of Computing (Software Engineering)" },
+      "year": "2015",
+      "gpa": "4.35/4.5"
+    },
+    {
+      "degree": { "ko": "석사", "en": "M.S." },
+      "school": { "ko": "한국과학기술원 (KAIST)", "en": "Korea Advanced Institute of Science and Technology (KAIST)" },
+      "major": { "ko": "전산학부", "en": "School of Computing" },
+      "year": "2011",
+      "gpa": "4.28/4.5"
+    },
+    {
+      "degree": { "ko": "학사", "en": "B.S." },
+      "school": { "ko": "경북대학교", "en": "Kyungpook National University" },
+      "major": { "ko": "컴퓨터학부", "en": "School of Computer Science" },
+      "year": "2009",
+      "gpa": "4.12/4.5"
+    }
+  ],
+
+  "career": [
+    {
+      "start": "2024-03",
+      "end": null,
+      "org": { "ko": "경상국립대학교 컴퓨터과학부", "en": "Dept. of Computer Science, Gyeongsang National University" },
+      "description": { "ko": "교수", "en": "Professor" }
+    },
+    {
+      "start": "2021-03",
+      "end": "2024-02",
+      "org": { "ko": "경상국립대학교 컴퓨터과학부", "en": "Dept. of Computer Science, Gyeongsang National University" },
+      "description": { "ko": "부교수", "en": "Associate Professor" }
+    },
+    {
+      "start": "2019-03",
+      "end": "2021-02",
+      "org": { "ko": "경상국립대학교 컴퓨터과학부", "en": "Dept. of Computer Science, Gyeongsang National University" },
+      "description": { "ko": "조교수", "en": "Assistant Professor" }
+    },
+    {
+      "start": "2017-03",
+      "end": "2019-02",
+      "org": { "ko": "삼성전자 소프트웨어센터", "en": "Samsung Electronics, Software Center" },
+      "description": { "ko": "선임연구원 · 소프트웨어 아키텍처 팀", "en": "Senior Engineer, Software Architecture Team" }
+    },
+    {
+      "start": "2015-09",
+      "end": "2017-02",
+      "org": { "ko": "KAIST 소프트웨어공학연구실", "en": "Software Engineering Lab, KAIST" },
+      "description": { "ko": "박사후연구원 (Postdoctoral Researcher)", "en": "Postdoctoral Researcher" }
+    }
+  ],
+
+  "projects": [
+    {
+      "category": { "ko": "정부지원과제", "en": "Government-funded" },
+      "year": "2024",
+      "start": "2024-03",
+      "end": "2027-02",
+      "agency": { "ko": "한국연구재단 (NRF) 개인기초연구사업", "en": "National Research Foundation of Korea (NRF), Basic Research Program" },
+      "name": { "ko": "대규모 코드베이스를 위한 소프트웨어 진화 패턴 자동 탐지 프레임워크 개발", "en": "Automated Detection Framework for Software Evolution Patterns in Large-Scale Codebases" },
+      "role": { "ko": "연구책임자 (PI)", "en": "Principal Investigator" }
+    },
+    {
+      "category": { "ko": "산학협력과제", "en": "Industry-Academia Cooperation" },
+      "year": "2023",
+      "start": "2023-06",
+      "end": "2024-05",
+      "agency": { "ko": "(주)코드리버 소프트", "en": "CodeRiver Software Inc." },
+      "name": { "ko": "레거시 시스템 구조 개선을 위한 리팩토링 추천 도구 개발", "en": "Refactoring Recommendation Tool for Legacy System Architecture Improvement" },
+      "role": { "ko": "연구책임자", "en": "Project Lead" }
+    },
+    {
+      "category": { "ko": "정부지원과제 (교육부)", "en": "Government-funded (Ministry of Education)" },
+      "year": "2022",
+      "start": "2022-03",
+      "end": "2025-02",
+      "agency": { "ko": "한국연구재단 BK21 FOUR", "en": "NRF BK21 FOUR Program" },
+      "name": { "ko": "소프트웨어 융합 인재 양성 사업단", "en": "Software Convergence Talent Development Program" },
+      "role": { "ko": "참여교수", "en": "Participating Faculty" }
+    },
+    {
+      "category": { "ko": "국가과제 (방위산업)", "en": "National Defense R&D" },
+      "year": "2021",
+      "start": "2021-05",
+      "end": "2022-04",
+      "agency": { "ko": "국방과학연구소 (ADD)", "en": "Agency for Defense Development (ADD)" },
+      "name": { "ko": "임베디드 소프트웨어 구조 분석 및 결함 예측 연구", "en": "Structural Analysis and Defect Prediction for Embedded Software" },
+      "role": { "ko": "공동연구원", "en": "Co-Investigator" }
+    }
+  ],
+
+  "publications": [
+    {
+      "type": { "ko": "국제저널", "en": "International Journal" },
+      "title": "A Deep Learning Approach for Predicting Software Architectural Erosion",
+      "venue": "IEEE Transactions on Software Engineering (TSE)",
+      "year": "2023"
+    },
+    {
+      "type": { "ko": "국제저널", "en": "International Journal" },
+      "title": "Mining Code Change Patterns for Legacy System Refactoring",
+      "venue": "Empirical Software Engineering (EMSE)",
+      "year": "2022"
+    },
+    {
+      "type": { "ko": "국내학술대회", "en": "Domestic Conference" },
+      "title": { "ko": "대규모 오픈소스 프로젝트의 구조적 부채 분석", "en": "Analyzing Structural Debt in Large-Scale Open-Source Projects" },
+      "venue": { "ko": "한국소프트웨어공학학술대회 (KCSE)", "en": "Korea Conference on Software Engineering (KCSE)" },
+      "year": "2021"
+    },
+    {
+      "type": { "ko": "특허", "en": "Patent" },
+      "title": { "ko": "소프트웨어 구조 변화 탐지 방법 및 장치", "en": "Method and Apparatus for Detecting Software Structural Changes" },
+      "venue": { "ko": "등록특허 제10-2345678호", "en": "KR Patent No. 10-2345678" },
+      "year": "2022"
+    },
+    {
+      "type": { "ko": "특허", "en": "Patent" },
+      "title": { "ko": "코드 리팩토링 추천 시스템 및 그 방법", "en": "System and Method for Recommending Code Refactoring" },
+      "venue": { "ko": "출원특허 제10-2024-0012345호", "en": "KR Patent Application No. 10-2024-0012345" },
+      "year": "2024"
+    }
+  ],
+
+  "awards": [
+    {
+      "name": { "ko": "우수논문상", "en": "Best Paper Award" },
+      "org": { "ko": "한국소프트웨어공학회", "en": "Korean Society of Software Engineering" },
+      "year": "2023"
+    },
+    {
+      "name": { "ko": "최우수 강의상", "en": "Excellence in Teaching Award" },
+      "org": { "ko": "경상국립대학교", "en": "Gyeongsang National University" },
+      "year": "2021"
+    },
+    {
+      "name": { "ko": "신진연구자상", "en": "Emerging Researcher Award" },
+      "org": { "ko": "한국정보과학회", "en": "Korean Institute of Information Scientists and Engineers" },
+      "year": "2019"
+    }
+  ],
+
+  "skills": {
+    "tech": [
+      {
+        "category": { "ko": "프로그래밍 언어", "en": "Languages" },
+        "items": ["Java", "Python", "C/C++", "JavaScript", "TypeScript"]
+      },
+      {
+        "category": { "ko": "프레임워크 · 도구", "en": "Frameworks & Tools" },
+        "items": ["Spring", "Node.js", "Docker", "Git", "AWS"]
+      },
+      {
+        "category": { "ko": "연구 · 분석 도구", "en": "Research & Analysis" },
+        "items": ["SonarQube", "R", "LaTeX", "Jupyter"]
+      }
+    ],
+    "languages": [
+      { "name": { "ko": "한국어", "en": "Korean" }, "level": { "ko": "모국어", "en": "Native" } },
+      { "name": { "ko": "영어", "en": "English" }, "level": { "ko": "능숙 (TOEFL 108)", "en": "Fluent (TOEFL 108)" } },
+      { "name": { "ko": "일본어", "en": "Japanese" }, "level": { "ko": "기초", "en": "Basic" } }
+    ]
+  }
+}
