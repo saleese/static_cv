@@ -12,7 +12,7 @@
     "militaryService": { "ko": "해당없음", "en": "N/A" },
     "email": "saleese@gmail.com",
     "mobile": "010-1234-5678",
-    "affiliation": { "ko": "경상국립대학교 컴퓨터과학부", "en": "Dept. of Computer Science, Gyeongsang National University" },
+    "affiliation": { "ko": "경상국립대학교 소프트웨어공학과", "en": "Dept. of Software Engineering, Gyeongsang National University" },
     "social": [
       { "type": "github", "label": "GitHub", "url": "https://github.com/sunahlee" },
       { "type": "scholar", "label": "Google Scholar", "url": "https://scholar.google.com/citations?user=sunahlee" },
@@ -53,19 +53,19 @@
     {
       "start": "2024-03",
       "end": null,
-      "org": { "ko": "경상국립대학교 컴퓨터과학부", "en": "Dept. of Computer Science, Gyeongsang National University" },
+      "org": { "ko": "경상국립대학교 소프트웨어공학과", "en": "Dept. of Software Engineering, Gyeongsang National University" },
       "description": { "ko": "교수", "en": "Professor" }
     },
     {
       "start": "2021-03",
       "end": "2024-02",
-      "org": { "ko": "경상국립대학교 컴퓨터과학부", "en": "Dept. of Computer Science, Gyeongsang National University" },
+      "org": { "ko": "경상국립대학교 소프트웨어공학과", "en": "Dept. of Software Engineering, Gyeongsang National University" },
       "description": { "ko": "부교수", "en": "Associate Professor" }
     },
     {
       "start": "2019-03",
       "end": "2021-02",
-      "org": { "ko": "경상국립대학교 컴퓨터과학부", "en": "Dept. of Computer Science, Gyeongsang National University" },
+      "org": { "ko": "경상국립대학교 소프트웨어공학과", "en": "Dept. of Software Engineering, Gyeongsang National University" },
       "description": { "ko": "조교수", "en": "Assistant Professor" }
     },
     {
